@@ -61,7 +61,7 @@
 /*Grid for source grid-setup*/
 .res-grid{
   display: grid;
-  grid-template-columns: repeat(auto-fill, minimax(200px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   max-width: 900px;
   margin: 0 0 2.5rem 0;
 }
