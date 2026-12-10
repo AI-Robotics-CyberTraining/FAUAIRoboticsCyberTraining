@@ -1,56 +1,70 @@
 /* css for team page*/
-.team-section {
-  margin-left: 50px;
-  padding: 4rem 6% 4rem 3rem;
-  min-height: 70vh;
-  background: white;
+.team-role {
+  margin: 0 0 0.75rem 0;
+  color: #52606d;
 }
 
-.team-intro {
-  max-width: 700px;
-  margin: 0 0 2.5rem 0;
+/* Dropdown with bio and contact */
+.team-details {
+  border: 1px solid #dde3ea;
+  border-radius: 10px;
+  background: #f7f9fc;
 }
 
-/* One vertical list, like the SDSU team page */
-.team-list {
-  display: grid;
-  gap: 2.5rem;
-  max-width: 900px;
-}
-
-.team-member {
-  display: grid;
-  grid-template-columns: 160px 1fr;
-  column-gap: 1.75rem;
-  align-items: start;
-}
-
-.team-photo {
-  width: 160px;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  object-position: center;
-  border: 2px solid #003366;
-  border-radius: 12px;
-  box-sizing: border-box;
-}
-
-/* The owl logo is wide, so it sits inside the box instead of filling it */
-.team-photo.placeholder {
-  object-fit: contain;
-  padding: 1rem;
-  background: #f1f5fa;
-}
-
-.team-name {
-  margin: 0 0 0.5rem 0;
+.team-details summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.7rem 1rem;
   color: #003366;
-  font-size: 1.3rem;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+/* Hide the browser's default triangle (Safari needs the second rule) */
+.team-details summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Chevron on the right that flips when the dropdown opens */
+.team-details summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid #003366;
+  border-bottom: 2px solid #003366;
+  flex-shrink: 0;
+  transform: rotate(45deg);
+  transition: transform 0.2s;
+}
+
+.team-details[open] summary::after {
+  transform: rotate(-135deg);
+}
+
+.team-details summary:hover {
+  color: #cc0000;
+}
+
+.team-details-body {
+  padding: 0 1rem 1rem 1rem;
 }
 
 .team-bio {
-  margin: 0;
+  margin: 0 0 0.75rem 0;
   line-height: 1.6;
+}
+
+.team-contact {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  line-height: 1.8;
+}
+
+.team-contact a {
+  color: #003366;
 }
 
 /* Phones: photo on top, text below */
