@@ -202,18 +202,21 @@ body {
 }
 
 /* Phones: stack everything and drop the side space */
-@media (max-width: 1700px) {
+@media (max-width: 800px) {
   .page-body {
     grid-template-columns: 1fr;
     background: white;
   }
-  .banner-subtitle{
-    white-space: nowarp;
-  }
+
   .desc-section {
     --space-left: 1.5rem;
     --space-right: 1.5rem;
     grid-template-columns: 1fr;
     row-gap: 2rem;
+  }
+}
+@media (max-width: 1600px) {
+ .banner-subtitle{
+    white-space: nowarp;
   }
 }
