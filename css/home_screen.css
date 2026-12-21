@@ -242,6 +242,6 @@ body {
   .banner-subtitle{
     max-width: none;
     white-space: nowarp;
-    font-size: 1.2rem;
+    font-size: min(1.1rem, calc((100vw - var(--nav-width) - 40px) / 95));
   }
 }
