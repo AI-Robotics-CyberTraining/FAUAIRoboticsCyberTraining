@@ -1,13 +1,23 @@
 /* Body Rules, need to be */
 :root {
   --nav-width: 220px;
+  --blue: #003366;
+  --blue-dark: #04395d;
+  --red: #cc0000;
+  --gold: #e0a93b;
+  --ink: #1f2933;
+  --muted: #52606d;
+  --line: #dde3ea;
+  --surface: #f1f5fa;
 }
 html {
   scroll-behavior: smooth;
 }
 body {
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  color: var(--ink);
+  line-height: 1.6;
 }
 
 /* Banner */
@@ -18,7 +28,7 @@ body {
   position: relative;
   flex-direction: column;
   display: flex;
-  min-height: 500px;
+  min-height: 340px;
   padding: 2rem 1rem;
   background-image: linear-gradient(135deg, rgba(0, 0, 0, 0.75) 0%, rgba(0, 10, 26, 0.6) 40%, rgba(1, 49, 94, 0.5) 100%), url("../images/FAU_Breeze.jpg");  background-size: cover;
   background-repeat: no-repeat;
@@ -36,32 +46,32 @@ body {
   backdrop-filter: blur(4px);
 }
 .banner-title {
-  font-size: clamp(2.5rem, 8vw, 5.5rem);
-  font-weight: 500;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
   text-shadow: 2.5px 2.5px 8px rgba(0, 0, 0, 0.5);
-  color: antiquewhite;
+  color: white;
   margin: 0 0 1rem 0;
-  letter-spacing: -0.05em;
-  text-transform: capitalize;
+  letter-spacing: -0.01em;
+  text-transform: none;
 }
 .banner-subtitle {
-  font-size: clamp(1rem, 2.5vw, 1.4rem);
-  color: antiquewhite;
+  font-size: clamp(0.95rem, 1.6vw, 1.15rem);
+  color: #dce6f2;
   line-height: 1.5;
-  max-width: 1700px;
+  max-width: 60ch;
   margin: 0 auto;
 }
 .banner-logo {
-  height: 90px;
+  height: 64px;
   width: auto;
-  margin-bottom: 2rem;
+  margin-bottom: 1.25rem;
 }
 .banner-seperator{
   width: 95px;
   height: 4px;
   margin: 1.25rem auto;
   border: 0;
-  background-color: #e0a93b;
+  background-color: var(--gold);
 }
 .banner-supporttitle{
   margin: 1.5rem 0 0.5rem 0;
@@ -69,7 +79,7 @@ body {
   font-size: 0.75rem;
 }
 .banner-award{
-  color:#e0a93b;
+  color:var(--gold);
   font-weight: 700;
   text-decoration: none;
 }
@@ -81,14 +91,13 @@ body {
   position: relative;
   flex-direction: row;
   display: flex;
-  background-color: #003366;
+  background-color: var(--blue);
   padding: 2rem 1rem;
   max-height:50px;
 }
 .alt-banner-title{
   font-size: clamp(2.5rem, 2.5vw, 2.5rem);
   color: antiquewhite;
-  position: left;
   margin: 0 auto;
 }
 
@@ -107,7 +116,7 @@ body {
   display: grid;
   grid-template-columns: var(--nav-width) minmax(0, 1fr);
   align-items: start;
-  background: linear-gradient(to right, rgb(4, 57, 93) var(--nav-width), white var(--nav-width));
+  background: linear-gradient(to right, var(--blue-dark) var(--nav-width), white var(--nav-width));
 }
 .page-content {
   min-width: 0;
@@ -116,8 +125,8 @@ body {
 /* Dividing bar */
 .bar {
   width: 100%;
-  height: 15px;
-  background: linear-gradient(90deg, rgb(208, 7, 7) 0%, rgb(8, 95, 237) 60%, rgb(226, 218, 218) 100%);
+  height: 4px;
+  background: var(--red);
 }
 .bar2{ /* Used to divide sections for descriptions */
   width: 100%;
@@ -147,14 +156,14 @@ body {
 .desc-title {
   font-size: clamp(1.5rem, 3vw, 2rem);
   font-weight: 700;
-  color: #003366;
+  color: var(--blue);
   text-transform: none;
   letter-spacing: 0.02em;
   width: fit-content;
   background: none;
   padding: 0 0 0 1rem;
   margin: 0 0 2rem 0;
-  border-left: 6px solid #cc0000;
+  border-left: 6px solid var(--red);
 }
 .desc-par0 {
   font-size: 1.1rem;
@@ -181,7 +190,7 @@ body {
 .web-button {
   display: inline-block;
   padding: 0.8rem 1.6rem;
-  background: #003366;
+  background: var(--blue);
   color: white;
   font-weight: 700;
   text-decoration: none;
@@ -190,15 +199,15 @@ body {
 }
 
 .web-button:hover {
-  background: #cc0000;
+  background: var(--red);
 }
 
 .web-button.disabled {
-  background: #888;
+  background: #666;
   cursor: not-allowed;
 }
 .web-button.disabled:hover {
-  background: #888;
+  background: #666;
 }
 
 /* Phones: stack everything and drop the side space */
@@ -215,8 +224,16 @@ body {
     row-gap: 2rem;
   }
 }
-@media (max-width: 1600px) {
- .banner-subtitle{
-    white-space: nowarp;
-  }
+
+/* Footer */
+.site-footer {
+  padding: 2rem 3rem;
+  background: var(--blue-dark);
+  border-top: 4px solid var(--red);
+  color: #dce6f2;
+  font-size: 0.9rem;
+}
+.site-footer p {
+  max-width: 70ch;
+  margin: 0 0 0.5rem 0;
 }
