@@ -241,7 +241,7 @@ body {
 @media (min-width: 1300px){
   .banner-subtitle{
     max-width: none;
-    white-space: nowarp;
+    white-space: nowrap;
     font-size: min(1.1rem, calc((100vw - var(--nav-width) - 40px) / 95));
   }
 }
