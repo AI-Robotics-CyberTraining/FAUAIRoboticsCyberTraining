@@ -72,6 +72,18 @@
   font-size: 0.9rem;
 }
 
+/* A lab that runs inside the box */
+.lab-window.has-lab {
+  padding: 0;
+  overflow: hidden;
+}
+.lab-window iframe {
+  display: block;
+  width: 100%;
+  height: 480px;
+  border: 0;
+}
+
 .level-beginner     { background: #1f7a3d; }
 .level-intermediate { background: #9a6400; }
 .level-advanced     { background: #cc0000; }
